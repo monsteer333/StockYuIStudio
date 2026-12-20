@@ -2,8 +2,10 @@ name: Build Stock YuI Studio Debug APK
 
 on:
   workflow_dispatch:
-  push:
+  pull_request:
     branches: [ main ]
+  push:
+    branches: [ main, android/restore-native-studio ]
 
 jobs:
   build:
